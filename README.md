@@ -32,9 +32,6 @@ Each dataset contains files as follows:
 - `bundle_item.txt`: bundle composition (bundle-to-item membership)  
   - **format**: `[bundle_index][\t][item_index]` (one membership per line)
 
-- `outfit_data.txt`: another compact outfit composition file (outfit-to-items)  
-  - **format**: `[outfit_index],[item_index_1];[item_index_2];...`  
-  - Example: `0,3548;13185;17533`
 
 ### Meta information
 - `item_data.txt`: item metadata (CSV-like, comma-separated)  
