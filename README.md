@@ -48,7 +48,7 @@ Each dataset contains files as follows:
 ## Data Loader
 We provide a data loader (data_loader.py) to load relationship data as matrices and aesthetic data as arrays for ease of use.
 
-##Healthiness Aesthetic Evaluating
+## Aesthetic Evaluating
 We provide the evaluation code (evaluate_aesthetic.py) for two aesthetic metrics: aesthetic score and ranking exposure.
 
 
