@@ -48,4 +48,7 @@ Each dataset contains files as follows:
     - `单件服装评分`: list of per-item scores (e.g. `整体评分`, `设计与剪裁`, `色彩与图案`, `材质与质感`, `工艺与细节`, `实用性与舒适度`)
     - `套装整体评分`: overall outfit score (and sub-dimensions such as `搭配互补性`, `整体协调性`)
 
+## Data Loader
+We provide a data loader (data_loader.py) to load relationship data as matrices and aesthetic data as arrays for ease of use.
+
 
