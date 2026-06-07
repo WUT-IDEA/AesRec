@@ -14,21 +14,18 @@ AesRec is a dataset for aesthetics-aligned outfit recommendation and fashion aes
 
 ## Repository Structure
 
-| File or directory | Description |
-|---|---|
-| `AesRec/` | Main dataset directory. |
-| `AesRec/user_item.txt` | User-item interaction records. |
-| `AesRec/user_bundle_train.txt` | User-outfit interaction records for the training split. |
-| `AesRec/user_bundle_tune.txt` | User-outfit interaction records for the validation/tuning split. |
-| `AesRec/user_bundle_test.txt` | User-outfit interaction records for the test split. |
-| `AesRec/bundle_item.txt` | Outfit-to-item composition records. |
-| `AesRec/item_data.txt` | Item metadata, including category ID, image URL, and product title or description. |
-| `AesRec/qwen3_vl_plus.json` | Full Chinese annotation file with numerical ratings and textual rationales. |
-| `AesRec/qwen3_vl_plus_en.json` | English-schema benchmark annotation file with IDs and numerical ratings only. |
-| `AesRec/prompt.txt` | Chinese aesthetic rating prompt used during annotation. |
-| `AesRec/prompt-en.txt` | English version of the aesthetic rating prompt. |
-| `AesRec/data_loader.py` | Data loading utilities for interactions, outfit composition, item metadata, and aesthetic scores. |
-| `val/polve.csv` | Validation results on an external-source dataset, as described in the paper. |
+| File or directory         | Description                                                                        |
+| ------------------------- | ---------------------------------------------------------------------------------- |
+| `user_item.txt`         | User-item interaction records.                                                     |
+| `user_bundle_train.txt` | User-outfit interaction records for the training split.                            |
+| `user_bundle_tune.txt`  | User-outfit interaction records for the validation/tuning split.                   |
+| `user_bundle_test.txt`  | User-outfit interaction records for the test split.                                |
+| `bundle_item.txt`       | Outfit-to-item composition records.                                                |
+| `item_data.txt`         | Item metadata, including category ID, image URL, and product title or description. |
+| `qwen3_vl_plus.json`    | Full Chinese annotation file with numerical ratings and textual rationales.        |
+| `qwen3_vl_plus_en.json` | English-schema benchmark annotation file with IDs and numerical ratings only.      |
+| `prompt.txt`            | Chinese aesthetic rating prompt used during annotation.                            |
+| `prompt-en.txt`         | English version of the aesthetic rating prompt.                                    |
 
 ## Data Files
 
@@ -89,12 +86,6 @@ Example:
 ```text
 0,17,http://gw.alicdn.com/imgextra/...,TENNCO原创 「霓虹」文艺风牛皮小圆包V型设计粗线斜挎手拎女包
 ```
-
-The dataset references product images by URL. Please respect the terms of the original image providers when downloading or redistributing images.
-
-### Prompt Files
-
-`AesRec/prompt.txt` contains the Chinese annotation prompt, and `AesRec/prompt-en.txt` provides its English version. These files document the rating dimensions, score anchors, and requested JSON output format used during aesthetic annotation.
 
 ### Aesthetic Scoring Results (JSON)
 
